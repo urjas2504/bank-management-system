@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Customer Registration</title>
+    <link rel="stylesheet" href="../Css/style.css">
+    <script src="../Js/script.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>Customer Registration</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="register.html">Register</a>
+        <a href="customers.html">Customers</a>
+    </nav>
+</header>
+
+<div class="container">
+
+<form
+action="../Php/save_customer.php"
+method="POST"
+onsubmit="return validateForm()">
+
+<h2>Create New Account</h2>
+
+<label>Customer Name</label><br>
+<input type="text" id="name" name="name">
+
+<label>Phone Number</label><br>
+<input type="text" id="phone" name="phone">
+
+<label>Email</label><br>
+<input type="email" id="email" name="email"><br><br>
+
+<label>Account Type</label><br>
+
+<select id="accountType" name="accountType">
+    <option>Savings</option>
+    <option>Current</option>
+</select>
+
+<br><br>
+
+<label>Initial Deposit</label><br>
+<input type="number" id="deposit" name="deposit">
+
+<input type="submit" value="Create Account">
+
+</form>
+
+</div>
+
+</body>
+</html>
